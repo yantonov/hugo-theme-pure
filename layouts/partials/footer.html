@@ -1,7 +1,7 @@
 <footer class="footer" itemscope itemtype="http://schema.org/WPFooter">
   {{- partial "social.html" . }}
   <div class="copyright">
-    {{-  $current := now.Format "2006" }}
+    {{-  $current := "2027" }}
     &copy;
     {{- if ne .Site.Params.since $current -}}
         {{- print .Site.Params.since }}  -
